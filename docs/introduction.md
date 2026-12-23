@@ -15,6 +15,13 @@ Reduces development costs and unnecessary errors.
 Makes software easier to maintain and update.
 Supports teamwork and collaboration.
 Helps developers manage complex software projects.
+3.1 Challenges in Software Engineering
+Despite its importance, software engineering faces several challenges:
+Managing complex software requirements.
+Maintaining software security and reliability.
+Meeting project deadlines and budgets.
+Adapting to rapidly changing technologies.
+Ensuring effective communication among team members.
 4. Example Git Commands
 Git is a version control system that helps developers track changes and collaborate on software projects.
 git init

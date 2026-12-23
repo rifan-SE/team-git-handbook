@@ -12,17 +12,23 @@ After completing their work, they can merge their branches into the main branch.
 
 ## Example Git Commands
 
-1. Create a branch:
+1) Create a branch:
    git branch feature/login
 
-2. Switch to a branch:
+2) Switch to a branch:
    git switch feature/login
 
-3. Create and switch to a new branch:
+3) Create and switch to a new branch:
    git switch -c feature/signup
 
-4. List branches:
+4) List branches:
    git branch
 
-5. Merge a branch:
+5) Merge a branch:
    git merge feature/login
+   ## Benefits of Git Branching
+
+* Allows team members to work independently.
+* Keeps the main branch organized.
+* Makes collaboration easier.
+* Helps developers test new features safely.

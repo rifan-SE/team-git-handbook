@@ -10,3 +10,12 @@ Engineers should be honest about their skills, protect private data and respect 
 - `git log` shows who made each commit, which supports accountability.
 - `git blame README.md` shows who last changed each line.
 - `git status` shows changes so you can check them before committing.
+
+## Pull Requests and Code Review
+A pull request (PR) asks the team to add your branch to main. To create one:
+1. Create a branch with `git switch -c feature/my-topic`.
+2. Save your work with `git add` and `git commit`.
+3. Upload it with `git push -u origin feature/my-topic`.
+4. On GitHub, click Compare & pull request, add a title and description, choose a reviewer and create it.
+
+Code review is important because a teammate can find mistakes before they reach main. We also learn from each other.

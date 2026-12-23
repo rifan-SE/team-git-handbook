@@ -32,6 +32,8 @@ Software accreditation is the process of evaluating and officially recognizing e
 
 Software professionalism promotes ethical behavior, accountability, and quality in software development. Accreditation improves the quality of education and helps prepare graduates with the knowledge and skills required in the profession. Together, they contribute to building public trust, improving professional standards, and supporting the development of reliable software systems.
 
+
 # 3. Conclusion
 
 In conclusion, software professionalism and accreditation play essential roles in the software engineering field. Professionalism ensures that software engineers work ethically, responsibly, and competently, while accreditation helps maintain the quality of software engineering education. Both are necessary for developing skilled professionals and promoting excellence in the software industry.
+Software professionalism focuses on the behavior and responsibilities of individual engineers, whereas accreditation focuses on evaluating the quality of educational programs. Both work together to support professional excellence in software engineering.

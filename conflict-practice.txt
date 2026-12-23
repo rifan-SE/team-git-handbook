@@ -1,1 +1,2 @@
-Team Git Handbook - Nebat(contributor)
+Team Git Handbook - Nebat's version 
+Add Nebat version for merge conflict practice

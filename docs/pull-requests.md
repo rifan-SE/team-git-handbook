@@ -9,3 +9,4 @@ Engineers should be honest about their skills, protect private data and respect 
 ## Example commands
 - `git log` shows who made each commit, which supports accountability.
 - `git blame README.md` shows who last changed each line.
+- `git status` shows changes so you can check them before committing.

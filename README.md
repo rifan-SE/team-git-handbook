@@ -1,5 +1,7 @@
 # Team Git Handbook
+
 ## Introduction
-welcome to our Sotware Engineering team project.
-This handbook explain Git, GitHub, and software engineering professional practices.
-Team members:
+Welcome to our Software Engineering team project.
+This handbook explains Git, GitHub, and software engineering professional practices.
+
+Team Members:

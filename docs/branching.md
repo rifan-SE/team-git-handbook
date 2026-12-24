@@ -37,3 +37,6 @@ Software professionalism promotes ethical behavior, accountability, and quality 
 
 In conclusion, software professionalism and accreditation play essential roles in the software engineering field. Professionalism ensures that software engineers work ethically, responsibly, and competently, while accreditation helps maintain the quality of software engineering education. Both are necessary for developing skilled professionals and promoting excellence in the software industry.
 Software professionalism focuses on the behavior and responsibilities of individual engineers, whereas accreditation focuses on evaluating the quality of educational programs. Both work together to support professional excellence in software engineering.
+## Example commands
+- `git switch -c feature/my-topic` creates a new branch and moves to it.
+- `git branch` lists your branches.
